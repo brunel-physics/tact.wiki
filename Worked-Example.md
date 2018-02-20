@@ -18,7 +18,7 @@ The provided values in the configuration file do not need to be edited, with the
 
 To perform the classification, run
 ```bash
-python path/to/config.yaml
+tact path/to/config.yaml
 ```
 
 The tool will initially print the event counts in each process, in the format `unweighted (weighted)`. Next, the progress of the classification is recorded (if available). After this the [classification report](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html#sklearn.metrics.classification_report) and [confusion matrix](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html) are given for the test and training samples, followed by the two sample Kolmogorov-Smirnov test p-values in signal and background for the test and training samples. Finally, the feature importance is displayed, if available for the selected classifier.
